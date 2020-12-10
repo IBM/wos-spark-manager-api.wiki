@@ -7,12 +7,6 @@ Watson OpenScale can process millions of transactions without bringing the data 
 
 Because of the size of datasets to be processed, Watson OpenScale supports monitoring batch models by using Spark jobs. You can choose a Spark engine that is part of the Cloud Pak for Data environment or an external Hadoop Ecosystem.
 
-For an external Spark engine, you must meet certain requirements. When you choose a custom Spark engine that is external to Cloud Pak for Data, setting up this Spark Manager Application is one of the pre-requisites.
+For an external Spark engine, you must meet certain requirements. When you choose a custom Spark engine that is external to Cloud Pak for Data, setting up this Spark Manager Application is one of the pre-requisites. Refer to the following section to prepare the Spark Manager Application
 
-
-### Table of contents
-
-* [Requirements](Requirements)
-* [Installing dependencies](Packaging-and-Uploading-IBM-Watson-OpenScale-Spark-Job-dependencies)
-* [Packaging](Packing-the-application-into-a-docker-image)
-* [Running](Running-the-application)
+* [Preparing the Spark Manager Application](Preparing-the-Spark-Manager-Application)
