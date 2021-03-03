@@ -105,7 +105,7 @@ pip install --upgrade pip
  python -m pip install tqdm==4.32.1
  python -m pip install lime==0.1.1.34
  python -m pip install pyarrow
- python -m pip install ibm-wos-utils
+ python -m pip install ibm-wos-utils==2.0.2
 ```
 
 * Rather than running each command one by one, put all modules into a requirements.txt file and run the command just once. To install the required packages by using the requirements.txt file, create the file by adding the following lines to the file and then running the following command: `python -m pip install -r requirements.txt`
@@ -137,7 +137,7 @@ Contents of the requirement.txt file:
  tqdm==4.32.1
  lime==0.1.1.34
  pyarrow
- ibm-wos-utils
+ ibm-wos-utils==2.0.2
 ```
 
 8. Deactivate the virtual environment by running the `deactivate` command.
